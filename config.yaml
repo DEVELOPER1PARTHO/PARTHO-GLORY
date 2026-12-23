@@ -1,0 +1,25 @@
+game:
+  package: com.dts.freefireth      # FF MAX হলে: com.dts.freefiremax
+  template_dir: templates
+  threshold: 0.86
+
+guild:
+  id: "00000000"
+
+farm:
+  accounts_per_squad: 4
+  daily_cap_per_account: 30000
+  ap_per_minute: 10
+  min_match_seconds: 420
+  max_match_seconds: 1200
+  lobby_timeout: 90
+  queue_timeout: 240
+  cooldown: [25, 70]
+  jitter_px: 9
+  landing_spots: [[0.20,0.25],[0.75,0.30],[0.50,0.70],[0.30,0.55],[0.80,0.65]]
+
+devices:
+  - serial: emulator-5554
+  - serial: emulator-5556
+  - serial: emulator-5558
+  - serial: emulator-5560
